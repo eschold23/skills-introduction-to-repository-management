@@ -1,0 +1,7 @@
+# Core functionality - changes here should be rare!
+/src/app.py                   @eschold23
+/src/backend/database.py      @eschold23
+/src/backend/routers/auth.py  @eschold23
+
+# The frontend will need refactored soon to be more object oriented.
+/src/static/   @eschold23
